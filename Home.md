@@ -24,7 +24,7 @@
 - [Project Backlog](https://github.com/orgs/prac135/projects/1)
 
 ## 🚩Ground Rule
-- Git Branch 전략
+- [Git Branch 전략](https://github.com/prac135/prac1/wiki/Git-Branch-%EC%A0%84%EB%9E%B5)
 - Code Convention
 - Commit Convention 
 
